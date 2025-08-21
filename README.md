@@ -1,4 +1,4 @@
-Maths Agent with MCP Tools: This project is a math-focused AI agent that uses Groq's llama3-70b model to perform calculations by calling an external toolset.
+Maths Agent with MCP Tools: This  is a math-focused AI agent that uses Groq's llama3-70b model to perform calculations by calling an external toolset.
 
 Dependencies: Ensure you have the required libraries (pydantic-ai, groq, fastmcp, python-dotenv, logfire).
 
